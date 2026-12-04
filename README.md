@@ -1,5 +1,8 @@
 # Prontuário Diário MVP — Gestão Assistencial para Casas de Repouso (ILPI)
 
+**Demo em produção (Vercel):** https://prontuario-diario-mvp.vercel.app  
+**Healthcheck:** https://prontuario-diario-mvp.vercel.app/api/health
+
 Aplicação web **mobile-first** de **prontuário diário, rotina assistencial e auditoria de evoluções** desenvolvida para **Instituições de Longa Permanência para Idosos (ILPIs / casas de repouso)**.
 
 Construída com **Next.js 16 (App Router + Turbopack)**, **TypeScript (`strict`)**, **Tailwind CSS v4**, **jsPDF** e **Playwright E2E**, projetada para operar em **modo vitrine autossuficiente (`demo_vitrine`)** sem exigir banco externo ou variáveis de ambiente obrigatórias — mantendo a modelagem completa de referência para **PostgreSQL / Supabase** pronta para evolução em produção.
