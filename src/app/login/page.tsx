@@ -1,8 +1,8 @@
 "use client";
 
-import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useState } from "react";
+import { AppNav } from "@/components/app-nav";
 import { DEMO_STAFF_DIRECTORY } from "@/lib/demo-data";
 import { useProntuario } from "@/lib/prontuario-store";
 import { STAFF_ROLE_LABELS, type StaffRole } from "@/types/prontuario";
@@ -71,20 +71,7 @@ export default function DemoLoginPage() {
 
   return (
     <div className="min-h-screen bg-slate-50 text-slate-900">
-      <header className="border-b border-slate-200 bg-white">
-        <div className="mx-auto flex max-w-5xl items-center justify-between px-4 py-4 sm:px-6">
-          <Link
-            href="/"
-            className="inline-flex items-center gap-2 text-sm font-semibold text-slate-700 transition hover:text-teal-700"
-          >
-            ← Voltar ao início
-          </Link>
-          <span className="inline-flex items-center gap-1.5 rounded-full bg-emerald-50 px-3 py-1 text-xs font-semibold text-emerald-700 ring-1 ring-emerald-600/20">
-            <span className="h-1.5 w-1.5 rounded-full bg-emerald-500" />
-            Acesso Rápido • demo_vitrine
-          </span>
-        </div>
-      </header>
+      <AppNav />
 
       <main className="mx-auto max-w-5xl px-4 py-8 sm:px-6 sm:py-12">
         <div className="max-w-2xl">

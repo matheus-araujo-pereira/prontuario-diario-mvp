@@ -3,14 +3,9 @@
 import Image from "next/image";
 import Link from "next/link";
 import { useState } from "react";
+import { AppNav } from "@/components/app-nav";
 import { useProntuario } from "@/lib/prontuario-store";
-import { STAFF_ROLE_LABELS, type StaffRole } from "@/types/prontuario";
-
-const ROLE_BADGE_STYLES: Record<StaffRole, string> = {
-  enfermeiro: "bg-teal-50 text-teal-800 ring-teal-600/20",
-  cuidador: "bg-sky-50 text-sky-800 ring-sky-600/20",
-  gestor: "bg-indigo-50 text-indigo-800 ring-indigo-600/20",
-};
+import { STAFF_ROLE_LABELS } from "@/types/prontuario";
 
 const HIGHLIGHTS = [
   {
@@ -59,59 +54,7 @@ export function InstitutionalHome() {
 
   return (
     <div className="min-h-screen bg-slate-50 text-slate-900">
-      <header className="sticky top-0 z-20 border-b border-slate-200/80 bg-white/95 backdrop-blur">
-        <div className="mx-auto flex max-w-6xl flex-col gap-3 px-4 py-3.5 sm:flex-row sm:items-center sm:justify-between sm:px-6">
-          <div className="flex items-center gap-3">
-            <div
-              aria-hidden="true"
-              className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-teal-700 text-sm font-bold text-white shadow-sm"
-            >
-              PD
-            </div>
-            <div>
-              <div className="flex flex-wrap items-center gap-2">
-                <span className="text-base font-bold tracking-tight text-slate-900">
-                  Prontuário Diário
-                </span>
-                <span className="inline-flex items-center gap-1.5 rounded-full bg-emerald-50 px-2.5 py-0.5 text-[11px] font-semibold text-emerald-700 ring-1 ring-emerald-600/20">
-                  <span className="h-1.5 w-1.5 rounded-full bg-emerald-500" />
-                  Modo Vitrine
-                </span>
-              </div>
-              <p className="text-xs text-slate-500">
-                Gestão Assistencial e Evolução Diária • Casa de Repouso (ILPI)
-              </p>
-            </div>
-          </div>
-
-          <div className="flex flex-wrap items-center justify-between gap-2 sm:justify-end">
-            <div className="flex items-center gap-2 rounded-xl border border-slate-200 bg-slate-50 px-3 py-1.5">
-              <div className="text-left">
-                <p className="text-[11px] font-medium uppercase tracking-wide text-slate-500">
-                  Perfil ativo
-                </p>
-                <div className="flex items-center gap-2">
-                  <span className="text-sm font-semibold text-slate-900">
-                    {currentStaff.name}
-                  </span>
-                  <span
-                    className={`rounded-full px-2 py-0.5 text-[11px] font-semibold ring-1 ${ROLE_BADGE_STYLES[currentStaff.role]}`}
-                  >
-                    {STAFF_ROLE_LABELS[currentStaff.role]}
-                  </span>
-                </div>
-              </div>
-            </div>
-
-            <Link
-              href="/login"
-              className="inline-flex items-center justify-center rounded-lg border border-slate-300 bg-white px-3 py-2 text-xs font-semibold text-slate-700 transition hover:bg-slate-100"
-            >
-              Trocar perfil
-            </Link>
-          </div>
-        </div>
-      </header>
+      <AppNav />
 
       <main className="mx-auto max-w-6xl px-4 py-8 sm:px-6 sm:py-12">
         <section className="overflow-hidden rounded-3xl border border-slate-200 bg-white shadow-sm">
