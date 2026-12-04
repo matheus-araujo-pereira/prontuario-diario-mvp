@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Avatar Seu José Roberto">
+  <rect width="120" height="120" rx="60" fill="#ede9fe" />
+  <circle cx="60" cy="46" r="22" fill="#f0c1a0" />
+  <path d="M39 40c2-11 10-18 21-18s19 7 21 18c-6-4-13-6-21-6s-15 2-21 6z" fill="#cbd5e1" />
+  <circle cx="52" cy="46" r="2.2" fill="#1e293b" />
+  <circle cx="68" cy="46" r="2.2" fill="#1e293b" />
+  <path d="M50 54c4-2 16-2 20 0" fill="none" stroke="#94a3b8" stroke-width="3" stroke-linecap="round" />
+  <path d="M55 58c3 2 7 2 10 0" fill="none" stroke="#7c2d12" stroke-width="2" stroke-linecap="round" />
+  <path d="M24 106c5-20 19-30 36-30s31 10 36 30" fill="#4f46e5" />
+  <path d="M50 76l10 10 10-10" fill="none" stroke="#e0e7ff" stroke-width="3" stroke-linecap="round" />
+</svg>

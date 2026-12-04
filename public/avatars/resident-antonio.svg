@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Avatar Seu Antônio Carlos">
+  <rect width="120" height="120" rx="60" fill="#e0f2fe" />
+  <circle cx="60" cy="46" r="22" fill="#e9b897" />
+  <path d="M38 42c2-14 10-21 22-21s20 7 22 21c-5-6-13-8-22-8s-17 2-22 8z" fill="#94a3b8" />
+  <rect x="46" y="42" width="11" height="8" rx="3" fill="none" stroke="#334155" stroke-width="2" />
+  <rect x="63" y="42" width="11" height="8" rx="3" fill="none" stroke="#334155" stroke-width="2" />
+  <line x1="57" y1="46" x2="63" y2="46" stroke="#334155" stroke-width="2" />
+  <path d="M53 56c3.5 2.5 10.5 2.5 14 0" fill="none" stroke="#7c2d12" stroke-width="2.3" stroke-linecap="round" />
+  <path d="M24 106c5-20 19-30 36-30s31 10 36 30" fill="#1d4ed8" />
+  <path d="M52 76l8 12 8-12" fill="#dbeafe" />
+</svg>

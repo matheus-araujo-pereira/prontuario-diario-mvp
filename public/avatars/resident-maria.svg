@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Avatar Dona Maria Helena">
+  <rect width="120" height="120" rx="60" fill="#e6f4f1" />
+  <circle cx="60" cy="46" r="22" fill="#f3c6a8" />
+  <path d="M36 45c2-17 12-26 24-26s22 9 24 26c-4-7-11-11-24-11s-20 4-24 11z" fill="#cbd5e1" />
+  <circle cx="48" cy="28" r="7" fill="#cbd5e1" />
+  <circle cx="72" cy="28" r="7" fill="#cbd5e1" />
+  <circle cx="52" cy="46" r="2.2" fill="#334155" />
+  <circle cx="68" cy="46" r="2.2" fill="#334155" />
+  <path d="M53 55c3.5 3.5 10.5 3.5 14 0" fill="none" stroke="#9a3412" stroke-width="2.4" stroke-linecap="round" />
+  <path d="M24 106c5-20 19-30 36-30s31 10 36 30" fill="#0f766e" />
+  <path d="M47 77l13 11 13-11" fill="none" stroke="#ccfbf1" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

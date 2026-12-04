@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Avatar Dona Terezinha">
+  <rect width="120" height="120" rx="60" fill="#fce7f3" />
+  <circle cx="60" cy="46" r="21" fill="#f5ccb0" />
+  <path d="M36 48c0-18 11-28 24-28s24 10 24 28c-5-9-13-13-24-13s-19 4-24 13z" fill="#d1d5db" />
+  <circle cx="52" cy="46" r="2.2" fill="#334155" />
+  <circle cx="68" cy="46" r="2.2" fill="#334155" />
+  <path d="M53 55c4 3 10 3 14 0" fill="none" stroke="#9f1239" stroke-width="2.3" stroke-linecap="round" />
+  <path d="M24 106c5-20 19-30 36-30s31 10 36 30" fill="#be185d" />
+  <path d="M46 79c5 5 23 5 28 0" fill="none" stroke="#fbcfe8" stroke-width="3" stroke-linecap="round" />
+</svg>

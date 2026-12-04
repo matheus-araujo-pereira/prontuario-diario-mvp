@@ -1,10 +1,11 @@
 import type { Metadata } from "next";
+import { ProntuarioProvider } from "@/lib/prontuario-store";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Prontuário Diário MVP — Modo Vitrine",
+  title: "Prontuário Diário MVP — Gestão e Evolução de Casa de Repouso",
   description:
-    "Sistema de prontuário diário e acompanhamento de residentes em modo vitrine autossuficiente.",
+    "Sistema de prontuário diário, rotina assistencial e rastreabilidade para casas de repouso em modo vitrine autossuficiente.",
 };
 
 export default function RootLayout({
@@ -14,7 +15,9 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="pt-BR">
-      <body className="min-h-screen antialiased">{children}</body>
+      <body className="min-h-screen antialiased">
+        <ProntuarioProvider>{children}</ProntuarioProvider>
+      </body>
     </html>
   );
 }

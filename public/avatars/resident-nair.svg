@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Avatar Dona Nair">
+  <rect width="120" height="120" rx="60" fill="#fef3c7" />
+  <circle cx="60" cy="47" r="21" fill="#d9a07b" />
+  <path d="M37 46c1-16 11-26 23-26s22 10 23 26c-5-8-12-12-23-12s-18 4-23 12z" fill="#e2e8f0" />
+  <circle cx="60" cy="21" r="8" fill="#e2e8f0" />
+  <circle cx="52" cy="47" r="2.2" fill="#1e293b" />
+  <circle cx="68" cy="47" r="2.2" fill="#1e293b" />
+  <path d="M53 56c4 3 10 3 14 0" fill="none" stroke="#7c2d12" stroke-width="2.3" stroke-linecap="round" />
+  <path d="M24 106c5-20 19-30 36-30s31 10 36 30" fill="#b45309" />
+  <circle cx="60" cy="84" r="3" fill="#fde68a" />
+  <circle cx="52" cy="82" r="2.5" fill="#fde68a" />
+  <circle cx="68" cy="82" r="2.5" fill="#fde68a" />
+</svg>
